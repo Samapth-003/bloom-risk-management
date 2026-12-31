@@ -1,6 +1,6 @@
 # Bloom Risk Management
 
-Phase 2 · Function 08 · [Open the fictional demo](https://samapth-003.github.io/bloom-terminal/?module=08)
+Phase 2 · Function 08 · [Open the fictional demo](https://samapth-003.github.io/bloom-infrastructure/?module=08)
 
 Reconstruct fixed quantities on shared observation dates. Measure peak-to-trough drawdown, sample deviation of daily returns and the largest final weight. No annualization or forecast.
 
@@ -24,8 +24,8 @@ console.table(records)
 
 ## Data contract
 
-Upstream data comes from [01](https://github.com/Samapth-003/bloom-real-time-market-data) · [07](https://github.com/Samapth-003/bloom-portfolio-management). Supply `quotes`, `positions` as illustrated in [example.json](example.json). Use the `records` arrays from version 1 views and timezone-qualified timestamps. Dates in daily series use India time. Monetary amounts use INR unless labeled otherwise. Missing metrics use null. Invalid inputs may throw TypeError.
+Upstream data comes from [01](https://github.com/Samapth-003/bloom-real-time-market-data) · [07](https://github.com/Samapth-003/bloom-infrastructure/tree/main/terminal/packages/bloom-portfolio-management). Supply `quotes`, `positions` as illustrated in [example.json](example.json). Use the `records` arrays from version 1 views and timezone-qualified timestamps. Dates in daily series use India time. Monetary amounts use INR unless labeled otherwise. Missing metrics use null. Invalid inputs may throw TypeError.
 
 Pass the records returned by Bloom Portfolio Management as `positions`.
 
-[The integrated dashboard](https://github.com/Samapth-003/bloom-terminal) pins this package by commit. Test changes here first, update its pin, then rebuild the dashboard. Examples are fictional and for descriptive research only.
+[The integrated dashboard](https://github.com/Samapth-003/bloom-infrastructure/tree/main/terminal) includes this package. Test changes here, update the copy under `terminal/packages` and rebuild the dashboard. Examples are fictional and for descriptive research only.
