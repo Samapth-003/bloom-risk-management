@@ -1,24 +1,23 @@
 {
   "name": "bloom-risk-management",
-  "version": "0.1.0",
-  "description": "Bloom Risk Management",
-  "main": "index.js",
-  "type": "commonjs",
+  "version": "2.0.0",
+  "description": "How much a set of Indian shares could lose, where the risk sits, and how large a trade should be.",
+  "type": "module",
+  "private": true,
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
   "scripts": {
-    "test": "node --test index.test.js",
-    "example": "node cli.js example.json"
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\"",
+    "example": "node cli.js src/sample.json"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.13"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Samapth-003/bloom-infrastructure.git",
-    "directory": "terminal/packages/bloom-risk-management"
-  },
-  "files": [
-    "index.js",
-    "cli.js",
-    "example.json"
-  ]
+    "url": "git+https://github.com/Samapth-003/bloom-risk-management.git"
+  }
 }
